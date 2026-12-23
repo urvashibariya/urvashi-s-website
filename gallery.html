@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery - Vidya Sagar Institute</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23ffbe0b'/%3E%3Cpath d='M8 26l24-11 24 11-24 11zM18 35v10q14 10 28 0V35L32 42z' fill='%2314213d'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="gallery">
+<header><b><svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Vidya Sagar Institute logo"><circle cx="32" cy="32" r="32" fill="#ffbe0b"/><path d="M8 26l24-11 24 11-24 11zM18 35v10q14 10 28 0V35L32 42z" fill="#14213d"/></svg>Vidya Sagar Institute</b><button id="menu">Menu</button><nav id="nav">
+  <a href="home.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="courses.html">Courses</a>
+  <a href="faculty.html">Faculty</a>
+  <a href="admissions.html">Admissions</a>
+  <a href="timetable.html">Timetable</a>
+  <a href="results.html">Results</a>
+  <a href="library.html">Library</a>
+  <a href="events.html">Events</a>
+  <a href="gallery.html" class="on">Gallery</a>
+  <a href="fees.html">Fees</a>
+  <a href="contact.html">Contact</a>
+  <a href="profile.html">Profile</a>
+  <a href="index.html">Log in</a>
+</nav></header>
+<main id="view">
+<h1>Campus life</h1>
+<p>Select a picture to see its name.</p>
+<p class="msg" id="cap">
+</p>
+<div class="grid">
+<button class="tile photo" onclick="cap.textContent='Convocation'"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlU2BGVBK_JjzzUajIR54sh5h2cEd0TQShwW4e4CGMGJakyTNTSjij4zA&s=10" alt="Convocation"></button>
+<button class="tile photo" onclick="cap.textContent='Science lab'"><img src="https://www.chitkara.edu.in/blogs/wp-content/uploads/2024/08/Laboratory-Science.jpg" alt="Science lab"></button>
+<button class="tile photo" onclick="cap.textContent='Computer lab'"><img src="https://www.imperial.ac.uk/media/migration/faculty-of-engineering/DOC_26--tojpeg_1421770161203_x2.jpg" alt="Computer lab"></button>
+<button class="tile photo" onclick="cap.textContent='Cricket match'"><img src="https://cgu-odisha.ac.in/wp-content/uploads/2025/01/0U6A1037-scaled.jpg" alt="Cricket match"></button>
+<button class="tile photo" onclick="cap.textContent='Library'"><img src="https://cdn.prod.website-files.com/689f009387b6b6b947c8a835/6a882986dcb588efdadfa527_pexels-pixabay-159775.jpg.webp" alt="Library"></button>
+<button class="tile photo" onclick="cap.textContent='Cultural night'"><img src="https://news.stanford.edu/__data/assets/image/0023/151772/Diwali-2023.jpeg" alt="Cultural night"></button>
+</div>
+</main>
+<footer>Vidya Sagar Institute. Sample website with demonstration content.</footer>
+<script src="script.js"></script>
+</body>
+</html>
